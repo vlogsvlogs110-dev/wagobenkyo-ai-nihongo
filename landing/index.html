@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WagoBenkyo — AI Nihongo Master | Tải APK Android 100% Offline</title>
+  <meta name="description" content="Tải NguyenVanTrung-ST6.apk (232 MB, v1.0.1) — Ứng dụng học tiếng Nhật 100% Offline với Local AI Sensei, lộ trình N5–N1, thi thử JLPT và Kanji Flash Match." />
+  <link rel="stylesheet" href="fonts/fonts.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <img src="assets/plates/washi-bg.png" alt="" class="washi-plate-anchor" aria-hidden="true" />
+
+  <header class="site-header">
+    <a href="#" class="header-brand">
+      <span class="brand-seal" aria-hidden="true"><span>帳</span><span>和</span><span>教</span><span>面</span></span>
+      <span class="brand-title">WagoBenkyo · AI Nihongo Master</span>
+    </a>
+
+    <nav class="header-nav" aria-label="Điều hướng chính">
+      <a href="#tinh-nang">Tính năng</a>
+      <a href="#lo-trinh">Lộ trình N5–N1</a>
+      <a href="#tai-apk">Tải APK</a>
+      <span class="version-pill">v1.0.1</span>
+    </nav>
+  </header>
+
+  <main>
+    <!-- First Viewport: Double-Page Kyoto Study Ledger -->
+    <section class="hero-ledger-wrap" aria-label="Giới thiệu và tải ứng dụng">
+      <div class="ledger-spread">
+        <div class="ledger-spine" aria-hidden="true"></div>
+
+        <!-- Left Page -->
+        <div class="ledger-page-left">
+          <div>
+            <h1 class="hero-headline">WagoBenkyo — Trợ lý học tiếng Nhật 100% Offline</h1>
+
+            <p class="hero-subcopy">
+              Học tiếng Nhật hiệu quả ngay trên Android không cần Internet với gia sư AI nội bộ, lộ trình chuẩn JLPT và thẻ Kanji tương tác.
+            </p>
+
+            <ul class="hero-bullets">
+              <li><strong>Local AI Sensei</strong> — Giải thích ngữ pháp &amp; sửa câu tức thì không cần mạng</li>
+              <li><strong>Lộ trình N5–N1</strong> — Bài học &amp; đề thi thử JLPT chuẩn xác theo từng cấp độ</li>
+              <li><strong>Kanji Flash Match</strong> — Ghi nhớ Hán tự bằng thẻ 3D &amp; luyện viết lưới ô vuông</li>
+            </ul>
+          </div>
+
+          <div class="cta-block" id="tai-apk">
+            <a href="https://github.com/vlogsvlogs110-dev/wagobenkyo-ai-nihongo/releases/download/v1.0.1/NguyenVanTrung-ST6.apk" class="primary-download-btn" id="primary-download">
+              <span>Tải APK (232 MB) · 合格</span>
+              <span class="hanko-seal-mark" aria-hidden="true"><span>高</span><span>帳</span><span>記</span><span>格</span></span>
+            </a>
+            <p class="apk-meta">NguyenVanTrung-ST6.apk · v1.0.1 · Android 100% Offline</p>
+          </div>
+        </div>
+
+        <!-- Right Page -->
+        <div class="ledger-page-right">
+          <div class="jlpt-bar">
+            <div class="jlpt-title-group">
+              <span class="jlpt-label">JLPT Mock Exam</span>
+              <span class="jlpt-timer" id="jlpt-timer">24:59</span>
+            </div>
+            <div class="jlpt-progress-group">
+              <span class="jlpt-count" id="jlpt-count">Câu 12/40 · N5</span>
+              <div class="jlpt-track" aria-hidden="true">
+                <div class="jlpt-fill" id="jlpt-fill"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="kanji-stage">
+            <button type="button" class="kanji-card-btn" id="kanji-card-btn" aria-label="Đổi thẻ Kanji mẫu">
+              <div class="kanji-grid-box">
+                <span class="kanji-glyph" id="kanji-glyph">漢</span>
+              </div>
+              <p class="kanji-title" id="kanji-title">漢 · Hán</p>
+              <span class="kanji-reading-pill" id="kanji-reading">かん · Hán tự</span>
+              <div class="kanji-card-footer">
+                <div class="kanji-dots" aria-hidden="true">
+                  <span class="kanji-dot is-active"></span>
+                  <span class="kanji-dot"></span>
+                  <span class="kanji-dot"></span>
+                </div>
+                <span aria-hidden="true">→</span>
+              </div>
+            </button>
+          </div>
+
+          <div class="sensei-notes" id="sensei-notes">
+            <p class="sensei-notes-title">Trung Sensei · Ghi chú ngữ pháp</p>
+            <p class="sensei-notes-topic" id="sensei-topic">は vs が · Thể 〜ます</p>
+            <p class="sensei-notes-body" id="sensei-body">
+              <span class="red-mark">✓ は</span> chỉ chủ đề · <span class="red-mark">が</span> nhấn mạnh chủ ngữ; chia đuôi <span class="red-mark">〜ます</span> lịch sự.
+            </p>
+          </div>
+        </div>
+
+        <!-- Right-edge Thumb Index Tabs -->
+        <div class="level-tabs" role="tablist" aria-label="Chọn cấp độ JLPT xem trước">
+          <button type="button" class="level-tab is-active" role="tab" aria-selected="true" data-level="N5">N5</button>
+          <button type="button" class="level-tab" role="tab" aria-selected="false" data-level="N4">N4</button>
+          <button type="button" class="level-tab" role="tab" aria-selected="false" data-level="N3">N3</button>
+          <button type="button" class="level-tab" role="tab" aria-selected="false" data-level="N2">N2</button>
+          <button type="button" class="level-tab" role="tab" aria-selected="false" data-level="N1">N1</button>
+          <button type="button" class="level-tab" role="tab" aria-selected="false" data-level="JLPT">JLPT</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Trung Sensei AI & Core Features Ledger -->
+    <section class="ledger-section" id="tinh-nang" aria-labelledby="tinh-nang-heading">
+      <div class="section-header-row">
+        <div>
+          <h2 id="tinh-nang-heading" class="section-title">5 Trụ cột học tiếng Nhật trong một tệp APK</h2>
+          <p class="section-lead">
+            Mọi dữ liệu từ vựng, ngữ pháp, mô hình AI hội thoại và phát âm giọng Tokyo được đóng gói sẵn trong ứng dụng—không cần kết nối mạng hay API key.
+          </p>
+        </div>
+        <div class="app-identity-chip">
+          <img src="assets/images/wagobenkyo_logo.png" alt="Logo WagoBenkyo" width="44" height="44" class="app-logo-img" />
+          <div>
+            <strong class="chip-name">Nguyen Van Trung</strong>
+            <span class="chip-sub">AI Nihongo Master</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Featured AI Sensei Spotlight -->
+      <div class="sensei-spotlight">
+        <div class="sensei-profile">
+          <img src="assets/images/ai_sensei_avatar.jpg" alt="Ảnh đại diện Trung Sensei AI" width="72" height="72" class="sensei-avatar" />
+          <div>
+            <h3 class="spotlight-title">Trung Sensei AI (Local On-Device Bot)</h3>
+            <p class="spotlight-desc">
+              Xử lý 100% ngoại tuyến ngay trên thiết bị Android. Luyện phản xạ giao tiếp tại cửa hàng tiện lợi Kombini, phỏng vấn xin việc Baito, hỏi đường Tokyo kèm phân tích trợ từ (は/が, に/で), chia thể động từ (て/ない/た) và phát âm TTS chuẩn Tokyo.
+            </p>
+          </div>
+        </div>
+        <div class="sensei-dialogue-sample" aria-label="Ví dụ hội thoại với Trung Sensei AI">
+          <div class="dialogue-row">
+            <span class="dialogue-role">Kombini</span>
+            <p class="dialogue-jp">お弁当を温めますか？</p>
+            <p class="dialogue-vi">Quý khách có muốn hâm nóng hộp cơm không?</p>
+          </div>
+          <div class="dialogue-row is-sensei">
+            <span class="dialogue-role red">Trung Sensei</span>
+            <p class="dialogue-vi"><strong>Phân tích:</strong> 温める (làm ấm) chia thể lịch sự <strong>〜ます</strong>, đuôi <strong>か</strong> tạo câu hỏi.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Ruled Feature Ledger Table -->
+      <div class="feature-ledger-grid">
+        <article class="feature-sheet">
+          <h3 class="feature-heading">Lộ trình N5 → N1 &amp; Gojūon</h3>
+          <p class="feature-text">
+            Chia 5 cấp độ rõ ràng từ N5 (Nhập môn) đến N1 (Bậc thầy). Mỗi bài học tích hợp Từ vựng (Kanji, Furigana, Romaji), Ngữ pháp đối chiếu, Flashcard Kanji 3D (Âm Hán Việt, Onyomi, Kunyomi) và bảng 50 chữ cái Hiragana/Katakana phát âm 1 chạm.
+          </p>
+        </article>
+
+        <article class="feature-sheet">
+          <h3 class="feature-heading">Thi thử JLPT bấm giờ</h3>
+          <p class="feature-text">
+            Bộ đề chuẩn format kỳ thi năng lực tiếng Nhật quốc tế với đồng hồ đếm ngược thời gian thực. Chấm điểm tự động, xếp loại Đỗ/Trượt (合格 Goukaku / 不合格 Fugoukaku) và xem lại lời giải chi tiết từng câu.
+          </p>
+        </article>
+
+        <article class="feature-sheet">
+          <h3 class="feature-heading">Mini Game: Kanji Flash Match</h3>
+          <p class="feature-text">
+            Thử thách phản xạ tốc độ cao trong 6 giây với hệ thống điểm Combo Multiplier (x2, x3, x4). Lưu kỷ lục High Score cục bộ và tích lũy điểm thưởng EXP duy trì chuỗi học tập hằng ngày.
+          </p>
+        </article>
+
+        <article class="feature-sheet">
+          <h3 class="feature-heading">Nguyen Van Trung VIP Club</h3>
+          <p class="feature-text">
+            Mở khóa trọn bộ tài liệu cao cấp N3–N1, văn hóa công sở Nhật Bản, không giới hạn lượt hỏi đáp cùng Trung Sensei AI và huy hiệu VIP Gold. Hỗ trợ bật/hủy dùng thử VIP ngay lập tức trong 1 chạm.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Section 3: N5 -> N1 Roadmap Strip -->
+    <section class="ledger-section" id="lo-trinh" aria-labelledby="lo-trinh-heading">
+      <div class="section-header-row">
+        <div>
+          <h2 id="lo-trinh-heading" class="section-title">Lộ trình học tập N5 đến N1</h2>
+          <p class="section-lead">Mỗi cấp độ đều lưu tiến độ Streak, EXP và kết quả bài thi ngay trên máy qua lưu trữ cục bộ.</p>
+        </div>
+      </div>
+
+      <ol class="roadmap-ledger">
+        <li class="roadmap-item">
+          <span class="roadmap-badge">N5</span>
+          <div>
+            <h3>Nhập môn</h3>
+            <p>Bảng chữ cái Gojūon, từ vựng &amp; trợ từ nền tảng.</p>
+          </div>
+        </li>
+        <li class="roadmap-item">
+          <span class="roadmap-badge">N4</span>
+          <div>
+            <h3>Sơ cấp</h3>
+            <p>Hội thoại đời sống, chia thể て/ない/た &amp; Kanji cơ bản.</p>
+          </div>
+        </li>
+        <li class="roadmap-item">
+          <span class="roadmap-badge">N3</span>
+          <div>
+            <h3>Trung cấp</h3>
+            <p>Đọc hiểu thực tế, kính ngữ &amp; kịch bản làm thêm Baito.</p>
+          </div>
+        </li>
+        <li class="roadmap-item">
+          <span class="roadmap-badge">N2</span>
+          <div>
+            <h3>Cao cấp</h3>
+            <p>Ngữ pháp văn viết, tin tức &amp; văn hóa công sở Nhật.</p>
+          </div>
+        </li>
+        <li class="roadmap-item">
+          <span class="roadmap-badge">N1</span>
+          <div>
+            <h3>Bậc thầy</h3>
+            <p>Hán tự nâng cao, luyện đề JLPT N1 &amp; phản xạ tức thì.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- Section 4: APK Specs & Android Sideload Guide -->
+    <section class="ledger-section" id="cai-dat" aria-labelledby="cai-dat-heading">
+      <div class="install-ledger">
+        <div class="install-steps-col">
+          <h2 id="cai-dat-heading" class="section-title">Hướng dẫn cài đặt APK trên Android</h2>
+          <p class="section-lead">
+            Vì đây là tệp cài đặt trực tiếp (Release APK), bạn chỉ cần 3 bước ngắn để cài đặt và học hoàn toàn ngoại tuyến:
+          </p>
+          <ol class="install-steps">
+            <li>
+              <strong>Tải tệp NguyenVanTrung-ST6.apk (232 MB)</strong> bằng nút tải màu đỏ trên trang này.
+            </li>
+            <li>
+              <strong>Mở tệp vừa tải</strong> trong mục Tệp đã tải xuống (Downloads) hoặc thanh thông báo Android.
+            </li>
+            <li>
+              <strong>Cho phép cài đặt ứng dụng không rõ nguồn gốc</strong> khi hệ thống hỏi, sau đó nhấn <em>Cài đặt (Install)</em> để hoàn tất.
+            </li>
+          </ol>
+        </div>
+
+        <div class="apk-spec-card">
+          <h3 class="spec-card-title">Thông số bản phát hành</h3>
+          <dl class="spec-list">
+            <div>
+              <dt>Tên tệp</dt>
+              <dd><code>NguyenVanTrung-ST6.apk</code></dd>
+            </div>
+            <div>
+              <dt>Phiên bản</dt>
+              <dd>v1.0.1 (Build 2)</dd>
+            </div>
+            <div>
+              <dt>Dung lượng</dt>
+              <dd>232 MB (232.336.593 bytes)</dd>
+            </div>
+            <div>
+              <dt>Nền tảng</dt>
+              <dd>Android · Flutter 3.47+ / Dart 3.13+</dd>
+            </div>
+            <div>
+              <dt>Chế độ</dt>
+              <dd>100% Offline Local AI + TTS</dd>
+            </div>
+          </dl>
+          <a href="https://github.com/vlogsvlogs110-dev/wagobenkyo-ai-nihongo/releases/download/v1.0.1/NguyenVanTrung-ST6.apk" class="primary-download-btn is-compact">
+            <span>Tải APK Ngay (232 MB)</span>
+            <span class="hanko-seal-mark" aria-hidden="true"><span>合</span><span>格</span></span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>WagoBenkyo · Nguyen Van Trung — AI Nihongo Master (v1.0.1)</p>
+    <p class="footer-note">Tệp cài đặt Android Release APK · Chạy 100% Offline trên thiết bị</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

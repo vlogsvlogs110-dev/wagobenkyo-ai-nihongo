@@ -1,0 +1,18 @@
+{
+  "buildPath": "comp",
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "landing/index.html"
+        ],
+        "createdAt": "2026-12-03T16:07:10.512Z",
+        "reason": "user confirmed: user chose Kyoto Indigo Study Ledger (washi ivory #f5eee6/#f6f2e9) and approved option-3.png"
+      }
+    ]
+  }
+}

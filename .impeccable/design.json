@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "name": "WagoBenkyo — AI Nihongo Master",
+  "seed": "seed:326cb32b147be434",
+  "artifact": "landing/index.html",
+  "colors": {
+    "primary": "#c53828",
+    "primaryHover": "#a82c1e",
+    "indigoInk": "#1a2948",
+    "indigoDeep": "#090d30",
+    "washiGround": "#f5eee6",
+    "washiPaper": "#f6f2e9",
+    "charcoalInk": "#1e2433",
+    "mutedInk": "#4f5666",
+    "ruleInk": "#c5c2bb"
+  },
+  "typography": {
+    "display": "\"Lora\", \"Rasa\", \"Noto Serif JP\", Georgia, serif",
+    "body": "\"Be Vietnam Pro\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif",
+    "mono": "ui-monospace, \"Cascadia Mono\", \"Consolas\", monospace"
+  },
+  "shadows": {
+    "ledger": "0 18px 40px -16px rgba(9, 13, 48, 0.25)",
+    "cta": "0 8px 20px -6px rgba(197, 56, 40, 0.45)",
+    "kanjiStack": "-7px 6px 0 -1px #f3efe6, -7px 6px 0 0px #1a2948, 0 14px 26px -12px rgba(9, 13, 48, 0.28)"
+  }
+}
