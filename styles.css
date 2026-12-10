@@ -290,6 +290,33 @@ body {
   letter-spacing: 0.01em;
 }
 
+.platform-alt-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.platform-alt-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 9px 12px;
+  border: 1.5px solid var(--indigo-ink);
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.72);
+  color: var(--indigo-deep);
+  text-decoration: none;
+  font-size: 13.5px;
+  font-weight: 700;
+  transition: background-color 150ms ease, color 150ms ease;
+}
+
+.platform-alt-btn:hover,
+.platform-alt-btn:focus-visible {
+  background: var(--indigo-ink);
+  color: var(--washi-paper);
+}
+
 /* Right Page */
 .ledger-page-right {
   padding: 24px 40px 22px 44px;
