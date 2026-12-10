@@ -210,7 +210,7 @@ body {
 .hero-subcopy {
   font-size: 18px;
   line-height: 1.48;
-  color: #0b0b11;
+  color: var(--charcoal-ink);
   margin: 0 0 20px;
   max-width: 48ch;
 }
@@ -223,7 +223,7 @@ body {
   gap: 13px;
   font-size: 16.5px;
   line-height: 1.45;
-  color: #0b0b14;
+  color: var(--charcoal-ink);
 }
 
 .hero-bullets li strong {
@@ -300,6 +300,7 @@ body {
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  gap: 7px;
   padding: 9px 12px;
   border: 1.5px solid var(--indigo-ink);
   border-radius: 6px;
@@ -429,7 +430,7 @@ body {
   width: 148px;
   height: 148px;
   margin: 0 auto 12px;
-  border: 1.5px solid #b5b8c2;
+  border: 1.5px solid var(--rule-ink);
   position: relative;
   display: grid;
   place-items: center;
@@ -455,7 +456,7 @@ body {
 
 .kanji-reading-pill {
   display: inline-block;
-  background: #ebe6db;
+  background: var(--washi-ground);
   color: var(--indigo-ink);
   font-size: 13px;
   font-weight: 600;
