@@ -1,11 +1,11 @@
 {
-    "name": "WagoBenkyo",
+    "name": "WagoBenkyo — AI Nihongo Master",
     "short_name": "WagoBenkyo",
-    "start_url": ".",
+    "start_url": "./",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "background_color": "#F6F2E9",
+    "theme_color": "#C53828",
+    "description": "Ứng dụng học tiếng Nhật N5–N1, Thi thử JLPT & AI Sensei.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
