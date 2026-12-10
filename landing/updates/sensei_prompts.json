@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-11",
+  "scenarios": [
+    {
+      "id": "kombini_bento",
+      "title": "Thanh toán tại Kombini",
+      "prompt": "お弁当を温めますか？",
+      "note": "Thể lịch sự 〜ます + trợ từ を chỉ đối tượng trực tiếp."
+    }
+  ]
+}

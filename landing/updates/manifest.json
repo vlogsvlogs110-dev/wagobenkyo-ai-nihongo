@@ -1,0 +1,11 @@
+{
+  "contentVersion": 1,
+  "packages": [
+    {
+      "id": "sensei_prompts",
+      "version": 1,
+      "url": "https://vlogsvlogs110-dev.github.io/wagobenkyo-ai-nihongo/updates/sensei_prompts.json",
+      "description": "Kịch bản hội thoại & giải thích ngữ pháp Trung Sensei AI"
+    }
+  ]
+}
